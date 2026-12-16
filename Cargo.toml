@@ -1,0 +1,17 @@
+[package]
+name = "dstat-rs"
+version = "0.1.0"
+edition = "2021"
+authors = ["az1xj"]
+license = "MIT"
+description = "Line diff statistics for two text files"
+
+[lib]
+name = "dstat"
+path = "src/lib.rs"
+
+[[bin]]
+name = "dstat"
+path = "src/main.rs"
+
+[dependencies]
