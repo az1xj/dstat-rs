@@ -27,6 +27,7 @@ Sample output:
 
 - CRLF and LF line endings compare as the same line
 - a trailing newline does not create an extra line
+- blank lines count as real lines and are matched like any other line
 - empty files are valid inputs
 - repeated lines are matched once each, not by position
 - missing or non-UTF-8 files exit with status 1
